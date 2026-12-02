@@ -1,6 +1,8 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss/theme.css';
+
+.wp-block-brakson-resume-vehicule {
+	@tailwind utilities;
+}
 
 /* Minimal reset scoped to the block, Tailwind preflight being disabled. */
 
